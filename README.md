@@ -1,13 +1,13 @@
 # Famous Face Detector
 
-A web application that detects and identifies celebrity faces in images using computer vision and large language models. The application provides detailed information about the detected celebrity, including their profession, nationality, and notable achievements.
+A web application that detects and identifies famous faces in images using computer vision and large language models. The application provides detailed information about the detected person, including their profession and nationality
 
 ## Features
 
 - Face detection using OpenCV
-- Celebrity recognition using Groq LLM API
+- Famous Face recognition using Groq LLM API
 - Real-time face highlighting with adjustable detection box
-- Detailed celebrity information retrieval
+- Detailed person information retrieval
 - Simple and intuitive web interface
 
 ## Demo
@@ -15,7 +15,7 @@ A web application that detects and identifies celebrity faces in images using co
 Here are some examples of the application in action:
 
 ![Demo 1](img/Demo1.png)
-_Celebrity detection and information display_
+_Face detection and information display_
 
 ![Demo 2](img/Demo2.png)
 _Interactive Q&A about the detected celebrity_
@@ -121,13 +121,13 @@ kubectl apply -f kubernetes-deplyment.yaml
 kubectl get svc llmops-app
 ```
 
-3. Upload an image containing a celebrity's face
+3. Upload an image containing a famous person's face
 
 4. The application will:
    - Detect and highlight the face
-   - Identify the celebrity
+   - Identify the perosn
    - Display biographical information
-   - Allow you to ask questions about the detected celebrity
+   - Allow you to ask questions about the detected person
 
 ## Features in Detail
 
@@ -139,17 +139,16 @@ kubectl get svc llmops-app
 
 ### Celebrity Recognition
 
-- Utilizes Groq's LLM API for celebrity identification
+- Utilizes Groq's LLM API for famous person identification
 - Provides structured information including:
   - Full Name
   - Profession
   - Nationality
   - Famous For
-  - Top Achievements
 
 ### Q&A System
 
-- Interactive question-answering about the detected celebrity
+- Interactive question-answering about the detected person
 - Powered by Groq's LLM
 - Provides concise and accurate responses
 
